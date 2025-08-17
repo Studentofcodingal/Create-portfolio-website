@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+        }
+        nav {
+            background-color: white;
+            padding: 10px;
+        }
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            }
+            li {
+                float: left;
+            }
+            li a {
+                display: block;
+            }
+            li a:hover {
+                background-color: aqua;
+            }
+        </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <h2>Interesting Information</h2>
+    <img src="tiger.jpeg" />
+    <br />
+    <button onclick="tiger()">Read More!</button>
+    <p id="tiger-info"></p>
+    <img src="lion.jpeg"/>
+    <br />
+    <button onclick="lion()">Read More!</button>
+    <p id="lion-info"></p>
+
+    <script>
+        function tiger() {
+            document.getElementById('tiger-info').innerHTML = 
+            "Tigers are the largest of the big cats, and each tiger has a unique pattern of stripes. They are solitary hunters, relying on their exceptional sight and hearing to stalk and ambush prey. A tiger's roar can be heard from a great distance and is known to be intimidating to other animals, according to Twinkl USA. ";
+        }
+
+        function lion() {
+            document.getElementById('lion-info').innerHTML = 
+            "Lions are social cats, living in groups called prides, and are the only big cat species to do so. Female lions are the primary hunters, and they often work together to bring down large prey like zebras and wildebeest, according to National Geographic Kids and See The Wild. A lion's roar can be heard up to 8 kilometers (5 miles) away, according to National Geographic Kids. ";
+        }
+    </script>
+</body>
+</html>
